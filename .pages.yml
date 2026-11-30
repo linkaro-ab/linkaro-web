@@ -322,6 +322,10 @@ content:
             label: 6. Välkomstfilmen på teckenspråk
             type: object
             fields:
+              - name: visa
+                label: Visa avsnittet på startsidan
+                type: boolean
+                description: Kryssa i när filmen finns. Så länge rutan är tom döljs hela avsnittet, även i Enkelt läge.
               - name: overrubrik
                 label: Överrubrik
                 type: string
@@ -436,7 +440,7 @@ content:
                     type: text
                     description: "Fetstil: **ord**. Länk: [text](/sida/). Kontaktuppgifter: {epost}, {sms}, {orgnr}."
               - name: s_video
-                label: Välkommen på teckenspråk
+                label: Välkommen på teckenspråk (visas bara när filmavsnittet är påslaget)
                 type: object
                 fields:
                   - name: rubrik

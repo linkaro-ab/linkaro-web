@@ -20,11 +20,13 @@ sokvag: /
     </div>
   </section>
 
+  {%- if s.h_video.visa %}
   <section class="wrap" aria-labelledby="s-video">
     <h2 id="s-video">{{ s.enkelt.s_video.rubrik | mdi | safe }}</h2>
     <p>{{ s.enkelt.s_video.stycke | mdi | safe }}</p>
     <p>{{ s.enkelt.s_video.stycke2 | mdi | safe }}</p>
   </section>
+  {%- endif %}
 
   <section class="wrap" aria-labelledby="s-tj">
     <h2 id="s-tj">{{ s.enkelt.s_tj.rubrik | mdi | safe }}</h2>
@@ -180,7 +182,8 @@ sokvag: /
 
 </div><!-- /normal-only -->
 
-<!-- Videon visas i båda lägena. -->
+<!-- Videon visas i båda lägena, men bara när "Visa avsnittet" är ikryssat i Pages CMS (h_video.visa). -->
+{%- if s.h_video.visa %}
 <section id="video" aria-labelledby="h-video" class="sec sec-panel">
   <div class="wrap g video-grid">
     <div class="video-txt">
@@ -214,6 +217,7 @@ sokvag: /
     </figure>
   </div>
 </section>
+{%- endif %}
 
 <div class="normal-only">
 

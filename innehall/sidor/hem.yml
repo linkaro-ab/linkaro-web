@@ -66,6 +66,7 @@ h_why:
     rubrik: Pålitlighet och uppföljning
     text: Tydlig bekräftelse, förberedda tolkar och uppföljning efteråt. Avvikelser hanterar vi snabbt och öppet.
 h_video:
+  visa: false
   overrubrik: På svenskt teckenspråk
   rubrik: Välkommen till Linkaro
   ingress: Susanne berättar kort vilka vi är, hur vi arbetar och hur du når oss. Du kan alltid fråga efter oss med namn när du bokar tolk.
